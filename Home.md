@@ -21,7 +21,7 @@ This file contains modules that handle parsing and generation of RapidIO packets
 This file contains a module that converts RapidIO maintenance packets into a simple, Wishbone similar, bus. It connects to inbound and outbound maintenance packet handlers in RioLogicalPackets.
 
 ### rtl/vhdl/RioSwitch.vhd
-This file contains a basic RapidIO switch IP.
+This file contains a basic RapidIO switch IP. The development-branch contains a RapidIO switch IP with support for the hot-swap feature. This version should work but has not yet been merged into the master branch.
 It has been synthesized to Spartan-6. 
 
 ### rtl/vhdl/RioPacketBuffer.vhd
@@ -33,7 +33,7 @@ This file contains a basic RapidIO LP-serial protocol IP. The LP-serial protocol
 It has been synthesized to Spartan-6 and Virtex-6. 
 
 ### rtl/vhdl/srio_pcs_struct.vhd
-This file contains a RapidIO PCS IP written to use a Xilinx GTX tranceiver. 
+This file contains a RapidIO PCS IP written to use a Xilinx GTX tranceiver. There are some problems with this that Arnaud has tried to fix in his "samama" branch. This branch is waiting to be merged into master.
 It has been synthesized to Virtex-6. 
 
 ### rtl/vhdl/RioPcsUart.vhd
